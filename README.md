@@ -72,6 +72,4 @@ An Arduino-based mini project designed to enhance vehicle safety through acciden
 
 ---
 
-> Developed by: JATHIN PUSULURI  
-> Guide: Dr. SRIRANJANI R, SR. Assistant Professor, SEEE
 
